@@ -1,0 +1,12 @@
+# Build artifacts
+/bin/
+/dist/
+*.exe
+*.out
+
+# Go workspace
+go.work
+
+# OS files
+.DS_Store
+Thumbs.db

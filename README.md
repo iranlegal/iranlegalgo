@@ -1,5 +1,5 @@
 # iranlegalgo
-
+[![Go Reference](https://pkg.go.dev/badge/github.com/iranlegal/iranlegalgo.svg)](https://pkg.go.dev/github.com/iranlegal/iranlegalgo)
 پکیج Go برای **Iran Legal (ایران‌لگال)** — ساخته شده برای نمایش مستندات و **دسترسی ساختاریافته به محتوای حقوقی، دسته‌بندی‌ها و ابزارهای کاربردی** در [pkg.go.dev](https://pkg.go.dev/).
 
 این ماژول اکنون سبک و آزمایشی است و حضور ایران‌لگال را در اکوسیستم Go تثبیت می‌کند. در گام‌های بعدی می‌تواند
